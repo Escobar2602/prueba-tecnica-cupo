@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colores */
+  --color-ink: #0F1620;
+  --color-surface: #16202C;
+  --color-surface-light: #1E2A38;
+  --color-amber: #F2A93B;
+  --color-teal: #2BA88F;
+  --color-coral: #E2574C;
+  --color-paper: #EDEAE0;
+  --color-paper-dim: #A8A296;
+
+  /* Tipografías */
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "IBM Plex Sans", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-body);
+}
